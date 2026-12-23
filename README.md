@@ -1,4 +1,13 @@
-# symcrys
+# symcrys, versions up to 0.17
+
+> [!IMPORTANT]
+> **This repository is archived.** Its successor is
+> [manganite/symcrys](https://github.com/manganite/symcrys), a library in Rust with packages for
+> Python and TypeScript, which PyPI and npm hold under the name `symcrys` from version 0.18 on. Its
+> API differs from the one described here: `pip install "symcrys<0.18"` and `npm install symcrys@0.17`
+> install the versions of this repository, which get no more fixes. Their documentation lies at
+> [manganite.github.io/symcrys-ts](https://manganite.github.io/symcrys-ts/). In the texts and issues
+> here, "symcrys" and `manganite/symcrys` are the present repository, now `symcrys-ts`.
 
 Crystallographic symmetry calculations in TypeScript: point groups, both crystallographic and
 magnetic, with their settings, symbols and properties, and the property tensors they allow. A
